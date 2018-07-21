@@ -189,6 +189,6 @@ As mentioned, this is not by any means an exhaustive list of rules! Other useful
 ***
 
 # References
-+ DfE R Style Guide
++ DfE R Style Guide - [Chris Thom](https://github.com/cwthom)
 
 
