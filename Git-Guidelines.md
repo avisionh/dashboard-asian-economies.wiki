@@ -140,7 +140,7 @@ These guidelines have been influenced by the following sources:
 + [GitHub Git Style Guide](https://github.com/agis/git-style-guide)
 + [iwisich Git Style Guide](https://gitlab.com/iwisich/git_workflow_example/blob/master/git_style_guide.md)
 + [Gravity Department Blog](http://gravitydept.com/blog/devising-a-git-repository-naming-convention)
-+ DfE Git Guidelines
++ DfE Git Guidelines - [Chris Thom](https://github.com/cwthom)
  
 ***
 
